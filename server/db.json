@@ -1,0 +1,28 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Tran Thi Binh",
+      "age": 17,
+      "grade": "11B1"
+    },
+    {
+      "id": "2",
+      "name": "Nguyen Van An",
+      "age": 16,
+      "grade": "10A1"
+    },
+    {
+      "id": "3",
+      "name": "Le Van C",
+      "age": 15,
+      "grade": "10A2"
+    },
+    {
+      "id": "1759010680946",
+      "name": "Tran Thi B",
+      "age": 16,
+      "grade": "10C2"
+    }
+  ]
+}
